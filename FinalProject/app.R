@@ -14,7 +14,7 @@ ui <- fluidPage(
 
     titlePanel("Suicide in the US"),
 
-    h5("In this app you can filter the suicide dataset by year, and independent varaiable. All variables have been adjusted for population (aka: is the denisity of variable in each observation), and observations are Each US State and DC. Note: 2020 is missing"),
+    h5("In this app you can filter the suicide dataset by year, and independent varaiable. All variables have been adjusted for population (aka: x is the denisity of the listed variable in each observation), and observations are each US State and DC. Note: 2020 is missing"),
  
     input_dark_mode(id = "mode"), 
     
