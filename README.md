@@ -3,7 +3,7 @@ Here is the code for my first shiny app!
 
 I've been working on a dissertation chapter looking at the socioeconomic and environmental factors that impact deaths by suicide in the US.
 
-Some of my analysis results do not make sense so this shiny app was made for me to visualize the data I've gathered and understand variable relationships with suicide deaths. 
+Some of my analysis results did not make sense so this shiny app was made for me to visualize the data I've gathered and understand variable relationships with suicide deaths. 
 
 
 Sources for Data:
